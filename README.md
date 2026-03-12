@@ -48,30 +48,6 @@ The backend acts as a **proxy** so the Meld API key is never exposed in the brow
 
 ## Project Structure
 MELD-SANDBOX-DEMO
-│
-├── client
-│ ├── src
-│ │ ├── App.jsx
-│ │ ├── App.css
-│ │ └── main.jsx
-│ ├── index.html
-│ └── package.json
-│
-├── server
-│ ├── index.js
-│ ├── package.json
-│ └── .env.example
-│
-├── screenshots
-│ ├── ui_display.jpg
-│ ├── Postman_Success.jpg
-│ ├── Postman_quote1.jpg
-│ ├── Postman_quote2.jpg
-│ └── Screenshot_Terminal.jpg
-│
-└── README.md
-
-
 
 client/ → React frontend UI  
 server/ → Express backend proxy for the Meld API  
