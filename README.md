@@ -54,17 +54,28 @@ MELD-SANDBOX-DEMO
 │ │ ├── App.jsx
 │ │ ├── App.css
 │ │ └── main.jsx
+│ ├── index.html
 │ └── package.json
 │
 ├── server
 │ ├── index.js
-│ └── package.json
+│ ├── package.json
+│ └── .env.example
+│
+├── screenshots
+│ ├── ui_display.jpg
+│ ├── Postman_Success.jpg
+│ ├── Postman_quote1.jpg
+│ ├── Postman_quote2.jpg
+│ └── Screenshot_Terminal.jpg
 │
 └── README.md
 
 
+
 client/ → React frontend UI  
-server/ → Express backend proxy for the Meld API
+server/ → Express backend proxy for the Meld API  
+screenshots/ → Demo screenshots for the integration
 
 ---
 
